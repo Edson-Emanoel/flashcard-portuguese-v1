@@ -1,0 +1,75 @@
+[
+  {
+    "id": "greetings",
+    "title": "Greetings",
+    "description": "Introduce yourself, be polite, and connect quickly.",
+    "icon": "👋",
+    "totalCards": 20,
+    "masteredCards": 0,
+    "color": "bg-yellow-100 text-yellow-600",
+    "cards": [
+      {
+        "id": "greet-1",
+        "frontText": "Bem-vindo",
+        "frontLanguage": "PORTUGUÊS",
+        "backText": "Welcome (male)",
+        "backLanguage": "ENGLISH",
+        "categoryLabel": "GREETINGS-14",
+        "context": "Used when greeting a male.",
+        "exampleSentence": "\"Bem-vindo à nossa escola.\"",
+        "exampleTranslation": "Welcome to our school."
+      },
+      {
+        "id": "greet-2",
+        "frontText": "Tudo bem?",
+        "frontLanguage": "PORTUGUÊS",
+        "backText": "How are you?",
+        "backLanguage": "ENGLISH",
+        "categoryLabel": "GREETINGS-02",
+        "exampleSentence": "\"Oi, tudo bem?\"",
+        "exampleTranslation": "Hi, how are you?"
+      }
+    ]
+  },
+  {
+    "id": "shopping",
+    "title": "Shopping",
+    "description": "Ask for sizes, deals, and shop with confidence.",
+    "icon": "🛍️",
+    "totalCards": 100,
+    "masteredCards": 12,
+    "color": "bg-pink-100 text-pink-600",
+    "cards": [
+      {
+        "id": "shop-1",
+        "frontText": "a reserva",
+        "frontLanguage": "PORTUGUÊS",
+        "backText": "the reservation",
+        "backLanguage": "ENGLISH",
+        "categoryLabel": "RESTAURANT-12",
+        "exampleSentence": "\"Eu tenho uma reserva para dois.\"",
+        "exampleTranslation": "I have a reservation for two."
+      },
+      {
+        "id": "shop-2",
+        "frontText": "quanto custa?",
+        "frontLanguage": "PORTUGUÊS",
+        "backText": "how much does it cost?",
+        "backLanguage": "ENGLISH",
+        "categoryLabel": "SHOPPING-05",
+        "exampleSentence": "\"Quanto custa essa camisa?\"",
+        "exampleTranslation": "How much does this shirt cost?"
+      }
+    ]
+  },
+  {
+    "id": "travel",
+    "title": "Travel",
+    "description": "Navigate airports, hotels, and directions.",
+    "icon": "✈️",
+    "totalCards": 45,
+    "masteredCards": 5,
+    "color": "bg-blue-100 text-blue-600",
+    "cards": []
+  }
+]
